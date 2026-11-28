@@ -12,7 +12,7 @@ partir de los ingredientes que tiene disponibles, sus preferencias de sabor, el 
 tiempo con el que cuenta, evitando que el modelo invente recetas fuera de la base de datos establecida.
 
 Para lograr respuestas precisas y confiables, el chatbot integra una arquitectura de Generación Aumentada por 
-Recuperación (RAG) conectada a una base de conocimiento estructurada en Excel (`recetas_postres.xlsx`), la 
+Recuperación (RAG) conectada a una base de conocimiento estructurada en Excel que nombramos `recetas_postres.xlsx`, la 
 cual reúne un catálogo variado de recetas como carlotas, pays fríos, mousses, gelatinas, flanes, pasteles fríos 
 y vasitos. Cuando el usuario envía una consulta, el módulo de recuperación normaliza el texto, contempla 
 variantes de singular y plural y calcula una puntuación de relevancia dando prioridad a coincidencias en 
