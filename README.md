@@ -16,4 +16,4 @@ Lista de ejercicios y prácticas del curso de Inteligencia Artificial.
 | **Ejercicio_7** | [Clustering con k-medias ejercicio 1](Ejercicio_7) |
 | **Ejercicio_8** | [Q-learning ejercicio 1](Ejercicio_8) |
 | **Ejercicio_9** | [Razonamiento_lógico ejercicio 1](Ejercicio_9) |
-
+| **Proyecto_Final** | [Proyecto final tema](Proyecto_Final) |
