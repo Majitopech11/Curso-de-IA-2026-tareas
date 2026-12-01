@@ -5,7 +5,7 @@
 
 ---
 
-Este proyecto implementa un chatbot que da recomendacionesde postres fríos sin horno apartir de los 
+Este proyecto implementa un chatbot que da recomendaciones de postres fríos sin horno apartir de los 
 ingredientes que el usuario tenga, esto esta desarrollado en Python con Streamlit, un modelo de lenguaje 
 y una arquitectura de recuperación aumentada por generación (RAG).El catálogo de 68 recetas se obtuvo 
 originalmente de una base en Excel (recetas_postres.xlsx) y se exportó al archivo recetas_postres.json, 
