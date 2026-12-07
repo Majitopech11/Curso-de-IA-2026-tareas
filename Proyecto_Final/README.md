@@ -40,8 +40,7 @@ de lenguaje para generar respuestas útiles y apegadas al catálogo de recetas d
 1. Instalar dependencias:
    ```bash
    pip install -r requirements.txt
-
-   ------
+---------
 
 ## Video demostrativo
 
