@@ -40,3 +40,9 @@ de lenguaje para generar respuestas útiles y apegadas al catálogo de recetas d
 1. Instalar dependencias:
    ```bash
    pip install -r requirements.txt
+
+   ------
+
+## Video demostrativo
+
+El video es este: (https://alumnosuady-my.sharepoint.com/:v:/r/personal/a24216424_alumnos_uady_mx/_layouts/15/stream.aspx?id=%2Fpersonal%2Fa24216424%5Falumnos%5Fuady%5Fmx%2FDocuments%2FVideo%5Fchatbot%2Emp4&share=cQoJZXpSQiLsRLwfj1d8zK0gEgUDTluxJYpN7tlIZ3ggYLHWOA) 
