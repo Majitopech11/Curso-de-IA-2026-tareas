@@ -1,0 +1,682 @@
+[
+  {
+    "id": 1,
+    "nombre": "Tiramisú clásico sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Tiramisú sin horno",
+    "sabor": "Café",
+    "tiempo_minutos": 25,
+    "ingredientes": "Galletas soletilla, café frío, queso crema o mascarpone, leche condensada, cacao en polvo",
+    "preparacion": "Remoja brevemente las galletas en café frío, alterna con crema batida y espolvorea cacao; refrigera 4 horas."
+  },
+  {
+    "id": 2,
+    "nombre": "Tiramisú de chocolate sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Tiramisú sin horno",
+    "sabor": "Chocolate",
+    "tiempo_minutos": 30,
+    "ingredientes": "Galletas soletilla, café frío, queso crema, chocolate semiamargo derretido, crema para batir",
+    "preparacion": "Alterna galletas ligeramente humedecidas con crema de queso y chocolate derretido; refrigera 4 horas."
+  },
+  {
+    "id": 3,
+    "nombre": "Tiramisú express de café sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Tiramisú sin horno",
+    "sabor": "Café",
+    "tiempo_minutos": 20,
+    "ingredientes": "Galletas de vainilla, café soluble frío, crema batida, leche condensada, canela",
+    "preparacion": "Arma capas rápidas de galleta en café, crema endulzada y toque de canela; enfría 2 horas."
+  },
+  {
+    "id": 4,
+    "nombre": "Tiramisú cremoso de cacao sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Tiramisú sin horno",
+    "sabor": "Cacao",
+    "tiempo_minutos": 25,
+    "ingredientes": "Soletillas, café frío, media crema, queso crema, azúcar glass, cacao amargo",
+    "preparacion": "Mezcla queso crema, media crema y azúcar glass, haz capas con galletas y espolvorea cacao."
+  },
+  {
+    "id": 5,
+    "nombre": "Tiramisú de moka frío sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Tiramisú sin horno",
+    "sabor": "Moka",
+    "tiempo_minutos": 30,
+    "ingredientes": "Galletas soletilla, café frío, cocoa en polvo, crema para batir, leche condensada",
+    "preparacion": "Integra café y cocoa a la crema, arma capas con las galletas y refrigera mínimo 3 horas."
+  },
+  {
+    "id": 6,
+    "nombre": "Tiramisú de vainilla y café sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Tiramisú sin horno",
+    "sabor": "Vainilla",
+    "tiempo_minutos": 25,
+    "ingredientes": "Soletillas, café frío, queso crema, esencia de vainilla, crema batida",
+    "preparacion": "Bate la crema con vainilla y queso crema, alterna con las galletas y refrigera 3 horas."
+  },
+  {
+    "id": 7,
+    "nombre": "Tiramisú en vasitos sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Tiramisú sin horno",
+    "sabor": "Café",
+    "tiempo_minutos": 20,
+    "ingredientes": "Galletas molidas o soletillas, café frío, queso crema, leche condensada, cacao",
+    "preparacion": "Coloca capas en vasitos individuales con galleta, crema y cacao; enfría 2 horas."
+  },
+  {
+    "id": 8,
+    "nombre": "Tiramisú suave de leche condensada sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Tiramisú sin horno",
+    "sabor": "Café",
+    "tiempo_minutos": 25,
+    "ingredientes": "Soletillas, café frío, leche condensada, crema para batir, cacao en polvo",
+    "preparacion": "Monta la crema con leche condensada, arma capas con galletas pasadas por café y refrigera."
+  },
+  {
+    "id": 9,
+    "nombre": "Tiramisú de chocolate blanco sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Tiramisú sin horno",
+    "sabor": "Chocolate blanco",
+    "tiempo_minutos": 30,
+    "ingredientes": "Galletas soletilla, café suave frío, chocolate blanco fundido, queso crema, crema batida",
+    "preparacion": "Combina el chocolate blanco entibiado con el queso y la crema, haz capas y refrigera 4 horas."
+  },
+  {
+    "id": 10,
+    "nombre": "Tiramisú helado de café sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Tiramisú sin horno",
+    "sabor": "Café",
+    "tiempo_minutos": 35,
+    "ingredientes": "Soletillas, café frío concentrado, crema para batir, leche condensada, chispas de chocolate",
+    "preparacion": "Alterna galletas, crema de café y chispas y lleva al congelador 1 hora o al refrigerador 4 horas."
+  },
+  {
+    "id": 11,
+    "nombre": "Carlota fría de limón",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Carlota fría",
+    "sabor": "Limón",
+    "tiempo_minutos": 20,
+    "ingredientes": "Galletas Marías, leche condensada, leche evaporada, jugo y ralladura de limón",
+    "preparacion": "Licúa las leches con el jugo de limón, arma capas con galletas y refrigera 3 horas."
+  },
+  {
+    "id": 12,
+    "nombre": "Carlota fría de mango",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Carlota fría",
+    "sabor": "Mango",
+    "tiempo_minutos": 25,
+    "ingredientes": "Galletas Marías, mango maduro, leche condensada, leche evaporada, jugo de limón",
+    "preparacion": "Licúa el mango con las leches y un toque de limón, alterna con galletas y refrigera 3 horas."
+  },
+  {
+    "id": 13,
+    "nombre": "Carlota fría de fresa",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Carlota fría",
+    "sabor": "Fresa",
+    "tiempo_minutos": 25,
+    "ingredientes": "Galletas Marías, fresas frescas, leche condensada, leche evaporada, media crema",
+    "preparacion": "Licúa las fresas con los lácteos, arma capas con galletas y refrigera 3 horas."
+  },
+  {
+    "id": 14,
+    "nombre": "Carlota fría de maracuyá",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Carlota fría",
+    "sabor": "Maracuyá",
+    "tiempo_minutos": 25,
+    "ingredientes": "Galletas Marías, pulpa de maracuyá, leche condensada, leche evaporada",
+    "preparacion": "Mezcla la pulpa con las leches, haz capas con galletas y enfría al menos 3 horas."
+  },
+  {
+    "id": 15,
+    "nombre": "Carlota fría de piña",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Carlota fría",
+    "sabor": "Piña",
+    "tiempo_minutos": 25,
+    "ingredientes": "Galletas Marías, piña en almíbar o natural, leche condensada, leche evaporada",
+    "preparacion": "Licúa la piña con las leches, arma capas con galletas y refrigera 3 horas."
+  },
+  {
+    "id": 16,
+    "nombre": "Carlota fría de chocolate",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Carlota fría",
+    "sabor": "Chocolate",
+    "tiempo_minutos": 25,
+    "ingredientes": "Galletas de chocolate o Marías, cocoa en polvo, leche condensada, leche evaporada",
+    "preparacion": "Licúa las leches con la cocoa, alterna con galletas y refrigera 3 horas."
+  },
+  {
+    "id": 17,
+    "nombre": "Carlota fría de coco",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Carlota fría",
+    "sabor": "Coco",
+    "tiempo_minutos": 25,
+    "ingredientes": "Galletas Marías, coco rallado, leche de coco, leche condensada, leche evaporada",
+    "preparacion": "Mezcla los lácteos y el coco rallado, haz capas con galletas y refrigera 3 horas."
+  },
+  {
+    "id": 18,
+    "nombre": "Carlota fría de café",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Carlota fría",
+    "sabor": "Café",
+    "tiempo_minutos": 20,
+    "ingredientes": "Galletas Marías, café soluble disuelto, leche condensada, leche evaporada",
+    "preparacion": "Licúa el café con las leches, arma capas con galletas y refrigera 3 horas."
+  },
+  {
+    "id": 19,
+    "nombre": "Carlota fría de durazno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Carlota fría",
+    "sabor": "Durazno",
+    "tiempo_minutos": 25,
+    "ingredientes": "Galletas Marías, duraznos en almíbar, leche condensada, leche evaporada",
+    "preparacion": "Licúa los duraznos con las leches, alterna con galletas y refrigera 3 horas."
+  },
+  {
+    "id": 20,
+    "nombre": "Carlota fría de limón y coco",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Carlota fría",
+    "sabor": "Limón y coco",
+    "tiempo_minutos": 25,
+    "ingredientes": "Galletas Marías, jugo de limón, coco rallado, leche condensada, leche evaporada",
+    "preparacion": "Combina jugo de limón y coco con las leches, haz capas con galletas y refrigera 3 horas."
+  },
+  {
+    "id": 21,
+    "nombre": "Pay frío de limón",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pay frío",
+    "sabor": "Limón",
+    "tiempo_minutos": 30,
+    "ingredientes": "Galleta molida, mantequilla derretida, queso crema, leche condensada, jugo de limón",
+    "preparacion": "Forma la base con galleta y mantequilla, bate el queso con la leche condensada y el limón, y refrigera 4 horas."
+  },
+  {
+    "id": 22,
+    "nombre": "Pay frío de mango",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pay frío",
+    "sabor": "Mango",
+    "tiempo_minutos": 35,
+    "ingredientes": "Galleta molida, mantequilla, queso crema, leche condensada, puré de mango, grenetina",
+    "preparacion": "Compacta la base, licúa el queso con mango y leche condensada, suma grenetina hidratada y refrigera 4 horas."
+  },
+  {
+    "id": 23,
+    "nombre": "Pay frío de fresa",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pay frío",
+    "sabor": "Fresa",
+    "tiempo_minutos": 30,
+    "ingredientes": "Galleta molida, mantequilla, queso crema, leche condensada, fresas picadas",
+    "preparacion": "Prepara la base de galleta, bate el queso con la leche condensada, añade fresas y refrigera 4 horas."
+  },
+  {
+    "id": 24,
+    "nombre": "Pay frío de queso con zarzamora",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pay frío",
+    "sabor": "Zarzamora",
+    "tiempo_minutos": 35,
+    "ingredientes": "Galleta molida, mantequilla, queso crema, leche condensada, mermelada o pulpa de zarzamora",
+    "preparacion": "Forma la base, acrema el queso con la leche condensada, cubre con zarzamora y refrigera 4 horas."
+  },
+  {
+    "id": 25,
+    "nombre": "Pay frío de chocolate",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pay frío",
+    "sabor": "Chocolate",
+    "tiempo_minutos": 30,
+    "ingredientes": "Galleta de chocolate molida, mantequilla, queso crema, leche condensada, chocolate derretido",
+    "preparacion": "Compacta la base de galleta, mezcla el queso con chocolate y leche condensada y refrigera 4 horas."
+  },
+  {
+    "id": 26,
+    "nombre": "Pay frío de coco",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pay frío",
+    "sabor": "Coco",
+    "tiempo_minutos": 30,
+    "ingredientes": "Galleta molida, mantequilla, queso crema, leche condensada, coco rallado",
+    "preparacion": "Forma la base, bate el queso con la leche condensada y el coco rallado y refrigera 4 horas."
+  },
+  {
+    "id": 27,
+    "nombre": "Pay frío de piña colada",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pay frío",
+    "sabor": "Piña y coco",
+    "tiempo_minutos": 35,
+    "ingredientes": "Galleta molida, mantequilla, queso crema, leche condensada, piña, coco rallado",
+    "preparacion": "Prepara la base, mezcla el queso con piña y coco y lleva a refrigeración 4 horas."
+  },
+  {
+    "id": 28,
+    "nombre": "Pay frío de maracuyá",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pay frío",
+    "sabor": "Maracuyá",
+    "tiempo_minutos": 30,
+    "ingredientes": "Galleta molida, mantequilla, queso crema, leche condensada, concentrado de maracuyá",
+    "preparacion": "Compacta la base, bate el queso con maracuyá y leche condensada y refrigera 4 horas."
+  },
+  {
+    "id": 29,
+    "nombre": "Pay frío de café",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pay frío",
+    "sabor": "Café",
+    "tiempo_minutos": 30,
+    "ingredientes": "Galleta molida, mantequilla, queso crema, leche condensada, café soluble",
+    "preparacion": "Forma la base, mezcla el queso con el café disuelto y la leche condensada y refrigera 4 horas."
+  },
+  {
+    "id": 30,
+    "nombre": "Pay frío de plátano y caramelo",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pay frío",
+    "sabor": "Plátano y caramelo",
+    "tiempo_minutos": 30,
+    "ingredientes": "Galleta molida, mantequilla, queso crema, leche condensada, plátano en rodajas, caramelo",
+    "preparacion": "Arma la base, coloca rodajas de plátano, cubre con la mezcla de queso y caramelo y refrigera 4 horas."
+  },
+  {
+    "id": 31,
+    "nombre": "Mousse fría de chocolate",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Mousse fría",
+    "sabor": "Chocolate",
+    "tiempo_minutos": 30,
+    "ingredientes": "Chocolate semiamargo o cocoa, crema para batir, leche condensada, grenetina",
+    "preparacion": "Funde el chocolate, incorpóralo a la crema batida con leche condensada y grenetina y refrigera 3 horas."
+  },
+  {
+    "id": 32,
+    "nombre": "Mousse fría de fresa",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Mousse fría",
+    "sabor": "Fresa",
+    "tiempo_minutos": 30,
+    "ingredientes": "Fresas frescas, crema para batir, leche condensada, grenetina",
+    "preparacion": "Licúa las fresas, mezcla con la crema batida y la grenetina disuelta y refrigera 3 horas."
+  },
+  {
+    "id": 33,
+    "nombre": "Mousse fría de mango",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Mousse fría",
+    "sabor": "Mango",
+    "tiempo_minutos": 30,
+    "ingredientes": "Mango maduro, crema para batir, leche condensada, grenetina",
+    "preparacion": "Integra el puré de mango a la crema batida con leche condensada y grenetina y refrigera 3 horas."
+  },
+  {
+    "id": 34,
+    "nombre": "Mousse fría de limón",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Mousse fría",
+    "sabor": "Limón",
+    "tiempo_minutos": 25,
+    "ingredientes": "Jugo y ralladura de limón, crema para batir, leche condensada, grenetina",
+    "preparacion": "Mezcla el limón con la leche condensada y grenetina, envuelve en crema batida y refrigera 3 horas."
+  },
+  {
+    "id": 35,
+    "nombre": "Mousse fría de maracuyá",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Mousse fría",
+    "sabor": "Maracuyá",
+    "tiempo_minutos": 30,
+    "ingredientes": "Pulpa de maracuyá, crema para batir, leche condensada, grenetina",
+    "preparacion": "Combina la pulpa con la leche condensada y grenetina, integra a la crema batida y refrigera 3 horas."
+  },
+  {
+    "id": 36,
+    "nombre": "Mousse fría de coco",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Mousse fría",
+    "sabor": "Coco",
+    "tiempo_minutos": 30,
+    "ingredientes": "Leche de coco y coco rallado, crema para batir, leche condensada, grenetina",
+    "preparacion": "Mezcla el coco con la crema batida y la grenetina hidratada y refrigera 3 horas."
+  },
+  {
+    "id": 37,
+    "nombre": "Mousse fría de café",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Mousse fría",
+    "sabor": "Café",
+    "tiempo_minutos": 25,
+    "ingredientes": "Café soluble, crema para batir, leche condensada, grenetina",
+    "preparacion": "Disuelve el café, mézclalo con leche condensada y grenetina, envuelve en crema y refrigera 3 horas."
+  },
+  {
+    "id": 38,
+    "nombre": "Mousse fría de durazno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Mousse fría",
+    "sabor": "Durazno",
+    "tiempo_minutos": 30,
+    "ingredientes": "Duraznos en almíbar, crema para batir, leche condensada, grenetina",
+    "preparacion": "Licúa los duraznos, únelos a la crema batida con grenetina y refrigera 3 horas."
+  },
+  {
+    "id": 39,
+    "nombre": "Mousse fría de chocolate blanco",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Mousse fría",
+    "sabor": "Chocolate blanco",
+    "tiempo_minutos": 30,
+    "ingredientes": "Chocolate blanco, crema para batir, leche condensada, grenetina",
+    "preparacion": "Funde el chocolate blanco, mézclalo con la crema batida y grenetina y refrigera 3 horas."
+  },
+  {
+    "id": 40,
+    "nombre": "Mousse fría de frutos rojos",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Mousse fría",
+    "sabor": "Frutos rojos",
+    "tiempo_minutos": 30,
+    "ingredientes": "Fresas, moras y frambuesas, crema para batir, leche condensada, grenetina",
+    "preparacion": "Haz puré de frutos rojos, mezcla con crema batida y grenetina y refrigera 3 horas."
+  },
+  {
+    "id": 41,
+    "nombre": "Gelatina cremosa de fresa",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Gelatina cremosa",
+    "sabor": "Fresa",
+    "tiempo_minutos": 25,
+    "ingredientes": "Gelatina de fresa, leche evaporada, leche condensada, media crema",
+    "preparacion": "Disuelve la gelatina, licúa con leche evaporada, condensada y media crema y refrigera hasta cuajar."
+  },
+  {
+    "id": 42,
+    "nombre": "Gelatina cremosa de piña",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Gelatina cremosa",
+    "sabor": "Piña",
+    "tiempo_minutos": 25,
+    "ingredientes": "Gelatina de piña, leche evaporada, leche condensada, media crema",
+    "preparacion": "Mezcla la gelatina disuelta con los lácteos y lleva a refrigeración hasta que firme."
+  },
+  {
+    "id": 43,
+    "nombre": "Gelatina cremosa de limón",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Gelatina cremosa",
+    "sabor": "Limón",
+    "tiempo_minutos": 25,
+    "ingredientes": "Gelatina de limón, leche evaporada, leche condensada, media crema",
+    "preparacion": "Licúa la gelatina disuelta con los tres lácteos y refrigera hasta cuajar."
+  },
+  {
+    "id": 44,
+    "nombre": "Gelatina cremosa de mango",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Gelatina cremosa",
+    "sabor": "Mango",
+    "tiempo_minutos": 30,
+    "ingredientes": "Gelatina de mango, mango en cubos, leche evaporada, leche condensada, media crema",
+    "preparacion": "Licúa la gelatina con los lácteos, agrega cubos de mango y refrigera hasta cuajar."
+  },
+  {
+    "id": 45,
+    "nombre": "Gelatina cremosa de coco",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Gelatina cremosa",
+    "sabor": "Coco",
+    "tiempo_minutos": 25,
+    "ingredientes": "Gelatina de coco o grenetina, coco rallado, leche evaporada, leche condensada",
+    "preparacion": "Integra el coco con los lácteos y la gelatina disuelta y refrigera hasta cuajar."
+  },
+  {
+    "id": 46,
+    "nombre": "Gelatina cremosa de mosaico",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Gelatina cremosa",
+    "sabor": "Frutal",
+    "tiempo_minutos": 45,
+    "ingredientes": "Gelatinas de sabores en cubos, leche evaporada, leche condensada, grenetina",
+    "preparacion": "Mezcla cubos de gelatina de colores con la base cremosa de leche y grenetina y refrigera."
+  },
+  {
+    "id": 47,
+    "nombre": "Gelatina cremosa de chocolate",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Gelatina cremosa",
+    "sabor": "Chocolate",
+    "tiempo_minutos": 25,
+    "ingredientes": "Gelatina o grenetina, cocoa en polvo, leche evaporada, leche condensada, media crema",
+    "preparacion": "Licúa la cocoa y los lácteos con la gelatina disuelta y refrigera hasta que cuaje."
+  },
+  {
+    "id": 48,
+    "nombre": "Gelatina cremosa de rompope",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Gelatina cremosa",
+    "sabor": "Rompope",
+    "tiempo_minutos": 25,
+    "ingredientes": "Grenetina sin sabor, rompope, leche evaporada, leche condensada",
+    "preparacion": "Combina el rompope y los lácteos con la grenetina hidratada y refrigera hasta cuajar."
+  },
+  {
+    "id": 49,
+    "nombre": "Gelatina cremosa de uva",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Gelatina cremosa",
+    "sabor": "Uva",
+    "tiempo_minutos": 25,
+    "ingredientes": "Gelatina de uva, leche evaporada, leche condensada, media crema",
+    "preparacion": "Licúa la gelatina disuelta con los lácteos y lleva al refrigerador hasta cuajar."
+  },
+  {
+    "id": 50,
+    "nombre": "Gelatina cremosa de cajeta",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Gelatina cremosa",
+    "sabor": "Cajeta",
+    "tiempo_minutos": 25,
+    "ingredientes": "Grenetina sin sabor, cajeta, leche evaporada, leche condensada",
+    "preparacion": "Mezcla cajeta y lácteos con la grenetina disuelta y refrigera hasta que firme."
+  },
+  {
+    "id": 51,
+    "nombre": "Vasito frío de fresa y crema",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Vasito frío",
+    "sabor": "Fresa",
+    "tiempo_minutos": 20,
+    "ingredientes": "Fresas picadas, crema batida, leche condensada, galleta triturada",
+    "preparacion": "Arma capas en vasitos con galleta, crema endulzada y fresas; refrigera 2 horas."
+  },
+  {
+    "id": 52,
+    "nombre": "Vasito frío de mango y galleta",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Vasito frío",
+    "sabor": "Mango",
+    "tiempo_minutos": 20,
+    "ingredientes": "Mango en cubos, galleta molida, crema batida, leche condensada",
+    "preparacion": "Alterna galleta, crema y cubos de mango en vasitos y enfría 2 horas."
+  },
+  {
+    "id": 53,
+    "nombre": "Vasito frío de chocolate y avellana",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Vasito frío",
+    "sabor": "Chocolate",
+    "tiempo_minutos": 20,
+    "ingredientes": "Crema de avellana y chocolate, crema batida, galleta triturada",
+    "preparacion": "Coloca capas en vasitos de galleta, crema y chocolate y refrigera 2 horas."
+  },
+  {
+    "id": 54,
+    "nombre": "Copa fría de tres leches sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Vasito frío",
+    "sabor": "Vainilla",
+    "tiempo_minutos": 25,
+    "ingredientes": "Bizcocho o galleta suave, leche condensada, leche evaporada, crema para batir, canela",
+    "preparacion": "Humedece la base con las tres leches, agrega crema batida y canela y refrigera 2 horas."
+  },
+  {
+    "id": 55,
+    "nombre": "Copa fría de limón y merengue",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Vasito frío",
+    "sabor": "Limón",
+    "tiempo_minutos": 25,
+    "ingredientes": "Galleta molida, crema de limón, crema batida o merengue, ralladura de limón",
+    "preparacion": "Sirve en copa intercalando galleta, crema de limón y cubierta suave; refrigera 2 horas."
+  },
+  {
+    "id": 56,
+    "nombre": "Vasito frío de arroz con leche",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Vasito frío",
+    "sabor": "Canela",
+    "tiempo_minutos": 25,
+    "ingredientes": "Arroz cocido frío, leche evaporada, leche condensada, canela molida, pasas",
+    "preparacion": "Mezcla el arroz frío con las leches y la canela, sirve en vasitos y refrigera 2 horas."
+  },
+  {
+    "id": 57,
+    "nombre": "Copa fría de plátano y chocolate",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Vasito frío",
+    "sabor": "Plátano y chocolate",
+    "tiempo_minutos": 20,
+    "ingredientes": "Plátano en rodajas, crema batida, salsa de chocolate, galleta triturada",
+    "preparacion": "Alterna en copa plátano, galleta, crema y salsa de chocolate y enfría 1 hora."
+  },
+  {
+    "id": 58,
+    "nombre": "Vasito frío de durazno y crema",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Vasito frío",
+    "sabor": "Durazno",
+    "tiempo_minutos": 20,
+    "ingredientes": "Duraznos en cubos, crema batida, leche condensada, galleta molida",
+    "preparacion": "Haz capas en vasitos con galleta, crema y durazno y refrigera 2 horas."
+  },
+  {
+    "id": 59,
+    "nombre": "Copa fría de coco y piña",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Vasito frío",
+    "sabor": "Piña y coco",
+    "tiempo_minutos": 20,
+    "ingredientes": "Piña picada, coco rallado, crema batida, leche condensada",
+    "preparacion": "Mezcla crema con coco y piña, sirve en copas y refrigera 2 horas."
+  },
+  {
+    "id": 60,
+    "nombre": "Vasito frío de galleta y caramelo",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Vasito frío",
+    "sabor": "Caramelo",
+    "tiempo_minutos": 20,
+    "ingredientes": "Galleta triturada, crema batida, caramelo líquido, nuez picada",
+    "preparacion": "Arma capas en vasitos de galleta, crema, caramelo y nuez y refrigera 2 horas."
+  },
+  {
+    "id": 61,
+    "nombre": "Pastel frío de galletas Oreo sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pastel frío",
+    "sabor": "Oreo y chocolate",
+    "tiempo_minutos": 30,
+    "ingredientes": "Galletas Oreo trituradas y enteras, queso crema, crema para batir, leche condensada, chispas de chocolate",
+    "preparacion": "Arma una base de galleta, alterna crema batida con queso y trozos de Oreo y refrigera mínimo 4 horas."
+  },
+  {
+    "id": 62,
+    "nombre": "Pastel frío de tres leches sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pastel frío",
+    "sabor": "Vainilla y tres leches",
+    "tiempo_minutos": 30,
+    "ingredientes": "Soletillas o panqué frío, leche condensada, leche evaporada, media crema, crema batida, canela",
+    "preparacion": "Acomoda capas de base bañadas con la mezcla de tres leches, cubre con crema batida y canela y refrigera 4 horas."
+  },
+  {
+    "id": 63,
+    "nombre": "Pastel frío de chocolate y crema sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pastel frío",
+    "sabor": "Chocolate",
+    "tiempo_minutos": 35,
+    "ingredientes": "Galletas de chocolate, chocolate semiamargo derretido, crema para batir, queso crema, leche condensada",
+    "preparacion": "Intercala capas de galleta de chocolate con mousse cremosa de cacao y refrigera 4 horas antes de cortar."
+  },
+  {
+    "id": 64,
+    "nombre": "Pastel frío de crepas con crema y fresa sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pastel frío",
+    "sabor": "Fresa",
+    "tiempo_minutos": 40,
+    "ingredientes": "Crepas frías listas, queso crema, crema batida, azúcar glass, fresas frescas rebanadas",
+    "preparacion": "Apila las crepas untando crema batida dulce y fresas entre cada capa y refrigera 3 horas."
+  },
+  {
+    "id": 65,
+    "nombre": "Pastel frío de mango y queso sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pastel frío",
+    "sabor": "Mango",
+    "tiempo_minutos": 35,
+    "ingredientes": "Galletas de vainilla, puré y cubos de mango, queso crema, leche condensada, crema para batir",
+    "preparacion": "Forma capas alternando galletas, crema de queso y mango fresco y refrigera 4 horas."
+  },
+  {
+    "id": 66,
+    "nombre": "Pastel frío de café y nuez sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pastel frío",
+    "sabor": "Café y nuez",
+    "tiempo_minutos": 30,
+    "ingredientes": "Galletas Marías o de vainilla, café frío, queso crema, leche condensada, nuez picada",
+    "preparacion": "Humedece ligeramente las galletas en café frío, alterna con crema dulce y nuez y refrigera 4 horas."
+  },
+  {
+    "id": 67,
+    "nombre": "Pastel frío de limón y merengue sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pastel frío",
+    "sabor": "Limón",
+    "tiempo_minutos": 30,
+    "ingredientes": "Galletas de vainilla, leche condensada, queso crema, jugo de limón, crema batida firme",
+    "preparacion": "Arma capas de galleta con crema ácida de limón, corona con crema batida y refrigera 4 horas."
+  },
+  {
+    "id": 68,
+    "nombre": "Pastel frío de durazno con crema sin horno",
+    "categoria": "Postre frío sin horno",
+    "tipo_postre": "Pastel frío",
+    "sabor": "Durazno",
+    "tiempo_minutos": 30,
+    "ingredientes": "Soletillas o galletas suaves, duraznos en almíbar, queso crema, leche condensada, crema para batir",
+    "preparacion": "Remoja brevemente las galletas en el almíbar, alterna con crema batida y durazno en cubos y refrigera 4 horas."
+  }
+]
